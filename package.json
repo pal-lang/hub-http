@@ -1,6 +1,6 @@
 {
   "name": "@pal-lang/hub-http",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "PAL hub plugin over HTTPS: sends a project's decision snapshot to a hub and hears back over a server-sent event stream, with long polling as the fallback.",
   "license": "Apache-2.0",
   "keywords": [
@@ -56,6 +56,6 @@
     "test": "node --test \"test/**/*.test.js\""
   },
   "dependencies": {
-    "@pal-lang/sdk": "~0.1.1"
+    "@pal-lang/sdk": "~0.1.2"
   }
 }
