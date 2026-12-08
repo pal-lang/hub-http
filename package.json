@@ -1,0 +1,61 @@
+{
+  "name": "@pal-lang/hub-http",
+  "version": "0.1.0",
+  "description": "PAL hub plugin over HTTPS: sends a project's decision snapshot to a hub and hears back over a server-sent event stream, with long polling as the fallback.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pal",
+    "pal-lang",
+    "pal-plugin"
+  ],
+  "homepage": "https://getpal.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pal-lang/hub-http.git"
+  },
+  "bugs": "https://github.com/pal-lang/hub-http/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./testing": {
+      "types": "./testing.d.ts",
+      "default": "./testing.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "testing.js",
+    "testing.d.ts",
+    "docs",
+    "README.md"
+  ],
+  "pal": {
+    "plugin": 1,
+    "kind": "hub",
+    "id": "http",
+    "contract": 1,
+    "options": [
+      "timeout_ms",
+      "stream"
+    ]
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@pal-lang/sdk": "0.1.0"
+  }
+}
